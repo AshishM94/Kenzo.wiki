@@ -19,7 +19,6 @@
 * HID usb keyboard/mouse support
 * sound control
 * governors: interactive, ondemand, conservative, performance, bioshock, impulse, chill, relaxed and despair
-* custom hotplug: lazyplug
 * I/O schedulers: sio, deadline, noop, bfq, cfq, fiops, fifo, sioplus, tripndroid, vr and zen
 * zram, zsmalloc backport from linux 3.15
 * ksm support
