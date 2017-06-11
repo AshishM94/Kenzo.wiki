@@ -15,7 +15,6 @@
 * big-cluster overclocked to 2.035GHz
 * custom voltage control
 * adreno boost
-* adreno idler
 * HID usb keyboard/mouse support
 * sound control
 * custom I/O schedulers: sio, fiops and zen
