@@ -18,14 +18,12 @@
 * adreno idler
 * HID usb keyboard/mouse support
 * sound control
-* governors: interactive, ondemand, conservative, performance, bioshock, impulse, chill, relaxed and despair
-* I/O schedulers: sio, deadline, noop, bfq, cfq, fiops, fifo, sioplus, tripndroid, vr and zen
-* zram, zsmalloc backport from linux 3.15
+* custom I/O schedulers: sio, fiops and zen
 * ksm support
 * wakelock toggles support
 * supported filesystems: cifs, exfat, ntfs, msdos-fs, nfs
 * ext4 filesystem backport from linux-3.18
-* f2fs filesystem updated upto v4.11
+* f2fs filesystem updated upto 16.05.2017
 * KCAL advanced color control
 * DriveDroid support
 * advanced TCP congestion algorithms
