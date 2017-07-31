@@ -22,7 +22,7 @@
 * wakelock toggles support
 * supported filesystems: cifs, exfat, ntfs, msdos-fs, nfs
 * ext4 filesystem backport from linux-3.18
-* f2fs filesystem updated upto 16.05.2017
+* f2fs filesystem backport from linux-4.13-rc2
 * KCAL advanced color control
 * DriveDroid support
 * advanced TCP congestion algorithms
