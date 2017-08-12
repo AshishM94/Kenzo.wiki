@@ -8,9 +8,8 @@
 
 **Features:**
 * linux version 3.10.107
-* compiled with my gcc 6.3.1 toolchain using crosstool-ng (source: https://github.com/AshishM94/crosstool-ng)
-* based on caf branch LA.BR.1.3.6_rbx.xx(rb1.19 as of now)
-* updated prima drivers(LA.BR.1.3.6_rb1.19)
+* based on caf branch LA.BR.1.3.6_rbx.xx(rb1.21 as of now)
+* updated prima drivers(LA.BR.1.3.6_rb1.21)
 * unlocked gpu 621MHz frequency
 * big-cluster overclocked to 2.035GHz
 * custom voltage control
